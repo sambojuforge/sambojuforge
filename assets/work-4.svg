@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="374" height="168" viewBox="0 0 374 168" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">AWS AMI Automation</title>
   <desc id="desc">Repeatable image creation, configuration management and compliance validation.</desc>
-  <rect x="0" y="0" width="374" height="168" rx="10" fill="#15283D"/>
-  <g transform="translate(16 13) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
-  <text x="45" y="33" font-size="19" fill="#FFFFFF" font-weight="700">AWS AMI Automation</text>
-  <text x="16" y="60" font-size="17" fill="#C5D6E8" font-weight="400">Repeatable image creation, configuration</text>
-  <text x="16" y="81" font-size="17" fill="#C5D6E8" font-weight="400">management and compliance validation.</text>
-  <path d="M16 99h342" stroke="#293C52"/>
-  <text x="16" y="120" font-size="16" fill="#A9BDD1" font-weight="400">Packer · Ansible · InSpec · Azure DevOps</text>
+  <path d="M0 0H760V137Q760 150 747 150H13Q0 150 0 137Z" fill="#0B1526"/>
+  <rect x="24" y="0" width="712" height="126" rx="10" fill="#15283D"/>
+  <g transform="translate(40 13) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
+  <text x="69" y="33" font-size="19" fill="#FFFFFF" font-weight="700">AWS AMI Automation</text>
+  <text x="40" y="60" font-size="17" fill="#C5D6E8" font-weight="400">Repeatable image creation, configuration management and compliance validation.</text>
+  <path d="M40 78h680" stroke="#293C52"/>
+  <text x="40" y="99" font-size="16" fill="#A9BDD1" font-weight="400">Packer · Ansible · InSpec · Azure DevOps</text>
+  <g transform="translate(705 8) scale(0.75000)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7 M8 7h9v9"/></g>
 </svg>

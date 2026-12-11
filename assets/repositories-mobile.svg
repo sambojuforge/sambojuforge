@@ -1,24 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="360" viewBox="0 0 320 360" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="101" viewBox="0 0 320 101" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">Infrastructure repositories</title>
   <desc id="desc">Infrastructure repositories for Linux, Windows web server and Windows SQL Server images.</desc>
-  <rect x="0" y="0" width="320" height="360" rx="13" fill="#0B1526"/>
+  <path d="M0 101V13Q0 0 13 0H307Q320 0 320 13V101Z" fill="#0B1526"/>
   <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3Z M6 8l4 4-4 4 M12 16h5"/></g>
   <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Infrastructure</text>
   <text x="46" y="60" font-size="22" fill="#FFFFFF" font-weight="700">repositories</text>
   <path d="M14 85h292" stroke="#293C52"/>
-  <rect x="14" y="96" width="292" height="78" rx="10" fill="#15283D"/>
-  <g transform="translate(23 102) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3Z M6 8l4 4-4 4 M12 16h5"/></g>
-  <text x="52" y="118" font-size="15" fill="#FFFFFF" font-weight="700">Linux_AMI</text>
-  <text x="23" y="140" font-size="14" fill="#C5D6E8" font-weight="400">Automated Linux build environment</text>
-  <text x="23" y="157" font-size="14" fill="#C5D6E8" font-weight="400">images.</text>
-  <rect x="14" y="182" width="292" height="78" rx="10" fill="#15283D"/>
-  <g transform="translate(23 188) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
-  <text x="52" y="204" font-size="15" fill="#FFFFFF" font-weight="700">Windows_Webserver_AMI</text>
-  <text x="23" y="226" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable Windows Server images for</text>
-  <text x="23" y="243" font-size="14" fill="#C5D6E8" font-weight="400">IIS.</text>
-  <rect x="14" y="268" width="292" height="78" rx="10" fill="#15283D"/>
-  <g transform="translate(23 274) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0 M3 6v12a9 4 0 0 0 18 0V6 M3 12a9 4 0 0 0 18 0"/></g>
-  <text x="52" y="290" font-size="15" fill="#FFFFFF" font-weight="700">Windows_SQLserver_AMI</text>
-  <text x="23" y="312" font-size="14" fill="#C5D6E8" font-weight="400">Automated Windows SQL Server image</text>
-  <text x="23" y="329" font-size="14" fill="#C5D6E8" font-weight="400">configuration.</text>
 </svg>

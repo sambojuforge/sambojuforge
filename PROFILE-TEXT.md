@@ -25,7 +25,7 @@ My work spans cloud platform architecture, infrastructure automation, software d
 
 ---
 
-## Flagship open-source project
+## Personal open-source project
 
 ### OpsPilot AI
 

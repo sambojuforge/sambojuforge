@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="117" viewBox="0 0 320 117" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="131" viewBox="0 0 320 131" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">AWS AMI Automation</title>
   <desc id="desc">Repeatable image creation, configuration management and compliance validation.</desc>
-  <rect x="0" y="0" width="320" height="117" rx="10" fill="#15283D"/>
-  <g transform="translate(12 9) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
-  <text x="41" y="25" font-size="15" fill="#FFFFFF" font-weight="700">AWS AMI Automation</text>
-  <text x="12" y="47" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable image creation, configuration</text>
-  <text x="12" y="64" font-size="14" fill="#C5D6E8" font-weight="400">management and compliance validation.</text>
-  <path d="M12 78h296" stroke="#293C52"/>
-  <text x="12" y="97" font-size="14" fill="#A9BDD1" font-weight="400">Packer · Ansible · InSpec · Azure DevOps</text>
+  <path d="M0 0H320V118Q320 131 307 131H13Q0 131 0 118Z" fill="#0B1526"/>
+  <rect x="14" y="0" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 9) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
+  <text x="55" y="25" font-size="15" fill="#FFFFFF" font-weight="700">AWS AMI Automation</text>
+  <text x="26" y="47" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable image creation, configuration</text>
+  <text x="26" y="64" font-size="14" fill="#C5D6E8" font-weight="400">management and compliance validation.</text>
+  <path d="M26 78h268" stroke="#293C52"/>
+  <text x="26" y="97" font-size="14" fill="#A9BDD1" font-weight="400">Packer · Ansible · InSpec · Azure DevOps</text>
+  <g transform="translate(275 8) scale(0.75000)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7 M8 7h9v9"/></g>
 </svg>

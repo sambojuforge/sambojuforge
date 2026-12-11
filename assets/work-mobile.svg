@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="146" viewBox="0 0 320 146" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">Selected engineering work</title>
   <desc id="desc">Selected engineering work: industrial IoT architecture, Lambda delivery, incident investigation and AMI automation.</desc>
-  <rect x="0" y="0" width="320" height="146" rx="13" fill="#0B1526"/>
+  <path d="M0 142V13Q0 0 13 0H307Q320 0 320 13V142Z" fill="#0B1526"/>
   <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
   <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Selected engineering</text>
   <text x="46" y="60" font-size="22" fill="#FFFFFF" font-weight="700">work</text>

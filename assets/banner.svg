@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="266" viewBox="0 0 760 266" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">Vamsi Krishna Samboju</title>
   <desc id="desc">Vamsi Krishna Samboju, Senior SRE and DevOps Engineering Lead. 12+ years in IT, 7+ in DevOps, 7+ in AWS.</desc>
-  <rect x="0" y="0" width="760" height="266" rx="13" fill="#0B1526"/>
+  <path d="M0 266V13Q0 0 13 0H747Q760 0 760 13V266Z" fill="#0B1526"/>
   <rect x="24" y="24" width="712" height="3" rx="1.5" fill="#8CC6EB"/>
-  <text x="24" y="54" font-size="15" fill="#8CC6EB" font-weight="400">CLOUD · PLATFORM · RELIABILITY · AI</text>
+  <text x="24" y="54" font-size="15" fill="#8CC6EB" font-weight="400">CLOUD · PLATFORM · DEVOPS · RELIABILITY · AI</text>
   <text x="24" y="104" font-size="39" fill="#FFFFFF" font-weight="700">Vamsi Krishna Samboju</text>
   <text x="24" y="142" font-size="22" fill="#C5D6E8" font-weight="700">Senior SRE &amp; DevOps Engineering Lead</text>
   <text x="24" y="171" font-size="17" fill="#A9BDD1" font-weight="400">Engineering reliable, secure, scalable and intelligent infrastructure.</text>
