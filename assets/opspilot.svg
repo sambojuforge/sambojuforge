@@ -1,43 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="686" viewBox="0 0 760 686" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-  <title id="title">Flagship engineering project</title>
-  <desc id="desc">Flagship engineering project: OpsPilot AI, an open-source infrastructure incident investigation and response project.</desc>
-  <rect x="0" y="0" width="760" height="686" rx="13" fill="#0B1526"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="598" viewBox="0 0 760 598" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">OpsPilot AI</title>
+  <desc id="desc">OpsPilot AI, an open-source infrastructure incident investigation and response project.</desc>
+  <rect x="0" y="0" width="760" height="598" rx="13" fill="#0B1526"/>
   <g transform="translate(24 23) scale(1.12500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 12 3 22 8 12 13Z M2 12 12 17 22 12 M2 16 12 21 22 16"/></g>
-  <text x="56" y="49" font-size="28" fill="#FFFFFF" font-weight="700">Flagship engineering project</text>
+  <text x="56" y="49" font-size="28" fill="#FFFFFF" font-weight="700">OpsPilot AI</text>
   <text x="24" y="87" font-size="15" fill="#8CC6EB" font-weight="400">OPEN-SOURCE · AI INFRASTRUCTURE</text>
   <path d="M24 104h712" stroke="#293C52"/>
-  <rect x="24" y="115" width="712" height="147" rx="10" fill="#15283D"/>
-  <g transform="translate(40 128) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 12 3 22 8 12 13Z M2 12 12 17 22 12 M2 16 12 21 22 16"/></g>
-  <text x="69" y="148" font-size="19" fill="#FFFFFF" font-weight="700">OpsPilot AI</text>
-  <text x="40" y="175" font-size="17" fill="#C5D6E8" font-weight="400">Intelligent Infrastructure Incident Investigation &amp; Response. Edge-native AI-assisted</text>
-  <text x="40" y="196" font-size="17" fill="#C5D6E8" font-weight="400">diagnostics, persistent incident state, evidence-driven reports and runbooks.</text>
-  <path d="M40 214h680" stroke="#293C52"/>
-  <text x="40" y="235" font-size="16" fill="#A9BDD1" font-weight="400">Independent open-source project</text>
-  <rect x="24" y="272" width="350" height="88" rx="10" fill="#15283D"/>
-  <g transform="translate(40 285) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></g>
-  <text x="69" y="305" font-size="19" fill="#FFFFFF" font-weight="700">400 automated tests</text>
-  <text x="40" y="332" font-size="17" fill="#C5D6E8" font-weight="400">Comprehensive automated validation.</text>
-  <rect x="386" y="272" width="350" height="88" rx="10" fill="#15283D"/>
-  <g transform="translate(402 285) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0 M3 6v12a9 4 0 0 0 18 0V6 M3 12a9 4 0 0 0 18 0"/></g>
-  <text x="431" y="305" font-size="19" fill="#FFFFFF" font-weight="700">3 Durable Object components</text>
-  <text x="402" y="332" font-size="17" fill="#C5D6E8" font-weight="400">Persistent distributed incident state.</text>
-  <rect x="24" y="372" width="350" height="133" rx="10" fill="#15283D"/>
-  <g transform="translate(40 385) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 5-9 10-9 10S3 17 3 12V6Z M8 12l3 3 5-6"/></g>
-  <text x="69" y="405" font-size="19" fill="#FFFFFF" font-weight="700">Deterministic security</text>
-  <text x="69" y="429" font-size="19" fill="#FFFFFF" font-weight="700">guardrails</text>
-  <text x="40" y="456" font-size="17" fill="#C5D6E8" font-weight="400">Restricted read-only infrastructure</text>
-  <text x="40" y="477" font-size="17" fill="#C5D6E8" font-weight="400">diagnostics.</text>
-  <rect x="386" y="372" width="350" height="133" rx="10" fill="#15283D"/>
-  <g transform="translate(402 385) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3Z M14 14h7v7h-7Z M10 6h7v8 M6 10v7h8"/></g>
-  <text x="431" y="405" font-size="19" fill="#FFFFFF" font-weight="700">Built-in AI resource</text>
-  <text x="431" y="429" font-size="19" fill="#FFFFFF" font-weight="700">governance</text>
-  <text x="402" y="456" font-size="17" fill="#C5D6E8" font-weight="400">Atomic reservation, fail-closed</text>
-  <text x="402" y="477" font-size="17" fill="#C5D6E8" font-weight="400">enforcement and graceful degradation.</text>
-  <rect x="24" y="515" width="712" height="147" rx="10" fill="#15283D"/>
-  <g transform="translate(40 528) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
-  <text x="69" y="548" font-size="19" fill="#FFFFFF" font-weight="700">Engineering stack</text>
-  <text x="40" y="575" font-size="17" fill="#C5D6E8" font-weight="400">Cloudflare Workers · Workers AI · Llama 3.3 · Agents SDK · Durable Objects · SQLite ·</text>
-  <text x="40" y="596" font-size="17" fill="#C5D6E8" font-weight="400">TypeScript · React</text>
-  <path d="M40 614h680" stroke="#293C52"/>
-  <text x="40" y="635" font-size="16" fill="#A9BDD1" font-weight="400">Credential-free mock mode</text>
+  <text x="24" y="132" font-size="17" fill="#C5D6E8" font-weight="400">Intelligent Infrastructure Incident Investigation &amp; Response. Edge-native AI-assisted</text>
+  <text x="24" y="153" font-size="17" fill="#C5D6E8" font-weight="400">diagnostics, persistent incident state, evidence-driven reports and runbooks.</text>
+  <rect x="24" y="184" width="350" height="88" rx="10" fill="#15283D"/>
+  <g transform="translate(40 197) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></g>
+  <text x="69" y="217" font-size="19" fill="#FFFFFF" font-weight="700">400 automated tests</text>
+  <text x="40" y="244" font-size="17" fill="#C5D6E8" font-weight="400">Comprehensive automated validation.</text>
+  <rect x="386" y="184" width="350" height="88" rx="10" fill="#15283D"/>
+  <g transform="translate(402 197) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0 M3 6v12a9 4 0 0 0 18 0V6 M3 12a9 4 0 0 0 18 0"/></g>
+  <text x="431" y="217" font-size="19" fill="#FFFFFF" font-weight="700">3 Durable Object components</text>
+  <text x="402" y="244" font-size="17" fill="#C5D6E8" font-weight="400">Persistent distributed incident state.</text>
+  <rect x="24" y="284" width="350" height="133" rx="10" fill="#15283D"/>
+  <g transform="translate(40 297) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 5-9 10-9 10S3 17 3 12V6Z M8 12l3 3 5-6"/></g>
+  <text x="69" y="317" font-size="19" fill="#FFFFFF" font-weight="700">Deterministic security</text>
+  <text x="69" y="341" font-size="19" fill="#FFFFFF" font-weight="700">guardrails</text>
+  <text x="40" y="368" font-size="17" fill="#C5D6E8" font-weight="400">Restricted read-only infrastructure</text>
+  <text x="40" y="389" font-size="17" fill="#C5D6E8" font-weight="400">diagnostics.</text>
+  <rect x="386" y="284" width="350" height="133" rx="10" fill="#15283D"/>
+  <g transform="translate(402 297) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3Z M14 14h7v7h-7Z M10 6h7v8 M6 10v7h8"/></g>
+  <text x="431" y="317" font-size="19" fill="#FFFFFF" font-weight="700">Built-in AI resource</text>
+  <text x="431" y="341" font-size="19" fill="#FFFFFF" font-weight="700">governance</text>
+  <text x="402" y="368" font-size="17" fill="#C5D6E8" font-weight="400">Atomic reservation, fail-closed</text>
+  <text x="402" y="389" font-size="17" fill="#C5D6E8" font-weight="400">enforcement and graceful degradation.</text>
+  <rect x="24" y="427" width="712" height="147" rx="10" fill="#15283D"/>
+  <g transform="translate(40 440) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
+  <text x="69" y="460" font-size="19" fill="#FFFFFF" font-weight="700">Engineering stack</text>
+  <text x="40" y="487" font-size="17" fill="#C5D6E8" font-weight="400">Cloudflare Workers · Workers AI · Llama 3.3 · Agents SDK · Durable Objects · SQLite ·</text>
+  <text x="40" y="508" font-size="17" fill="#C5D6E8" font-weight="400">TypeScript · React</text>
+  <path d="M40 526h680" stroke="#293C52"/>
+  <text x="40" y="547" font-size="16" fill="#A9BDD1" font-weight="400">Credential-free mock mode</text>
 </svg>

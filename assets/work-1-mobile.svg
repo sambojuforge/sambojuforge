@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="153" viewBox="0 0 320 153" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">AWS IoT Cloud Platform Architecture</title>
+  <desc id="desc">Industrial IoT cloud architecture, data ingestion and distributed infrastructure.</desc>
+  <rect x="0" y="0" width="320" height="153" rx="10" fill="#15283D"/>
+  <g transform="translate(12 9) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="41" y="25" font-size="15" fill="#FFFFFF" font-weight="700">AWS IoT Cloud Platform</text>
+  <text x="41" y="44" font-size="15" fill="#FFFFFF" font-weight="700">Architecture</text>
+  <text x="12" y="66" font-size="14" fill="#C5D6E8" font-weight="400">Industrial IoT cloud architecture, data ingestion</text>
+  <text x="12" y="83" font-size="14" fill="#C5D6E8" font-weight="400">and distributed infrastructure.</text>
+  <path d="M12 97h296" stroke="#293C52"/>
+  <text x="12" y="116" font-size="14" fill="#A9BDD1" font-weight="400">AWS IoT Core · Kinesis · Terraform ·</text>
+  <text x="12" y="133" font-size="14" fill="#A9BDD1" font-weight="400">Kubernetes</text>
+</svg>
