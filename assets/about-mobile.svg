@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="554" viewBox="0 0 320 554" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">About me</title>
+  <desc id="desc">About me. AWS: 7+ years, production experience. Azure: 2+ years, professional experience. GCP: Working Knowledge, Hands-on training.</desc>
+  <rect x="0" y="0" width="320" height="554" rx="13" fill="#0B1526"/>
+  <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M3 22v-3a9 9 0 0 1 18 0v3"/></g>
+  <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">About me</text>
+  <text x="14" y="67" font-size="14" fill="#8CC6EB" font-weight="400">ENGINEER · TECHNICAL LEADER</text>
+  <path d="M14 82h292" stroke="#293C52"/>
+  <text x="14" y="107" font-size="14" fill="#C5D6E8" font-weight="400">I am an infrastructure engineer and technical</text>
+  <text x="14" y="124" font-size="14" fill="#C5D6E8" font-weight="400">leader with 12+ years in IT and 7+ years in</text>
+  <text x="14" y="141" font-size="14" fill="#C5D6E8" font-weight="400">DevOps, cloud infrastructure and site reliability</text>
+  <text x="14" y="158" font-size="14" fill="#C5D6E8" font-weight="400">engineering. Most recently at Visa Technology</text>
+  <text x="14" y="175" font-size="14" fill="#C5D6E8" font-weight="400">and Operations, I supported mission-critical</text>
+  <text x="14" y="192" font-size="14" fill="#C5D6E8" font-weight="400">Kubernetes infrastructure across multiple</text>
+  <text x="14" y="209" font-size="14" fill="#C5D6E8" font-weight="400">global regions.</text>
+  <rect x="14" y="224" width="292" height="100" rx="10" fill="#15283D"/>
+  <g transform="translate(26 233) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="55" y="249" font-size="15" fill="#FFFFFF" font-weight="700">AWS</text>
+  <text x="26" y="271" font-size="14" fill="#C5D6E8" font-weight="400">7+ years</text>
+  <path d="M26 285h268" stroke="#293C52"/>
+  <text x="26" y="304" font-size="14" fill="#A9BDD1" font-weight="400">Production experience</text>
+  <rect x="14" y="332" width="292" height="100" rx="10" fill="#15283D"/>
+  <g transform="translate(26 341) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="55" y="357" font-size="15" fill="#FFFFFF" font-weight="700">Azure</text>
+  <text x="26" y="379" font-size="14" fill="#C5D6E8" font-weight="400">2+ years</text>
+  <path d="M26 393h268" stroke="#293C52"/>
+  <text x="26" y="412" font-size="14" fill="#A9BDD1" font-weight="400">Professional experience</text>
+  <rect x="14" y="440" width="292" height="100" rx="10" fill="#15283D"/>
+  <g transform="translate(26 449) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="55" y="465" font-size="15" fill="#FFFFFF" font-weight="700">GCP</text>
+  <text x="26" y="487" font-size="14" fill="#C5D6E8" font-weight="400">Working Knowledge</text>
+  <path d="M26 501h268" stroke="#293C52"/>
+  <text x="26" y="520" font-size="14" fill="#A9BDD1" font-weight="400">Hands-on training</text>
+</svg>

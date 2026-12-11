@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="263" viewBox="0 0 320 263" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Vamsi Krishna Samboju</title>
+  <desc id="desc">Vamsi Krishna Samboju, Senior SRE and DevOps Engineering Lead. 12+ years in IT, 7+ in DevOps, 7+ in AWS.</desc>
+  <rect x="0" y="0" width="320" height="263" rx="13" fill="#0B1526"/>
+  <rect x="14" y="14" width="292" height="3" rx="1.5" fill="#8CC6EB"/>
+  <text x="14" y="38" font-size="14" fill="#8CC6EB" font-weight="400">CLOUD · PLATFORM · RELIABILITY · AI</text>
+  <text x="14" y="72" font-size="24" fill="#FFFFFF" font-weight="700">Vamsi Krishna Samboju</text>
+  <text x="14" y="101" font-size="16" fill="#C5D6E8" font-weight="700">Senior SRE &amp; DevOps Engineering</text>
+  <text x="14" y="121" font-size="16" fill="#C5D6E8" font-weight="700">Lead</text>
+  <text x="14" y="146" font-size="14" fill="#A9BDD1" font-weight="400">Engineering reliable, secure, scalable and</text>
+  <text x="14" y="163" font-size="14" fill="#A9BDD1" font-weight="400">intelligent infrastructure.</text>
+  <path d="M14 173h292" stroke="#293C52"/>
+  <text x="62.666666666666664" y="199" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">12+</text>
+  <text x="62.666666666666664" y="219" font-size="14" fill="#A9BDD1" font-weight="400" text-anchor="middle">Years in IT</text>
+  <path d="M111 186v45" stroke="#293C52"/>
+  <text x="160.0" y="199" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">7+</text>
+  <text x="160.0" y="219" font-size="14" fill="#A9BDD1" font-weight="400" text-anchor="middle">Years in</text>
+  <text x="160.0" y="236" font-size="14" fill="#A9BDD1" font-weight="400" text-anchor="middle">DevOps</text>
+  <path d="M209 186v45" stroke="#293C52"/>
+  <text x="257.3333333333333" y="199" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">7+</text>
+  <text x="257.3333333333333" y="219" font-size="14" fill="#A9BDD1" font-weight="400" text-anchor="middle">Years in AWS</text>
+</svg>

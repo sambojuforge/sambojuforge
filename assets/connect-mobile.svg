@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="216" viewBox="0 0 320 216" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Let&#x27;s connect</title>
+  <desc id="desc">Let&#x27;s connect. Open to senior engineering opportunities.</desc>
+  <rect x="0" y="0" width="320" height="216" rx="13" fill="#0B1526"/>
+  <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M3 22v-3a9 9 0 0 1 18 0v3"/></g>
+  <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Let&#x27;s connect</text>
+  <text x="14" y="67" font-size="14" fill="#8CC6EB" font-weight="400">COLLABORATION · PROFESSIONAL</text>
+  <text x="14" y="84" font-size="14" fill="#8CC6EB" font-weight="400">OPPORTUNITIES</text>
+  <path d="M14 99h292" stroke="#293C52"/>
+  <text x="14" y="124" font-size="14" fill="#C5D6E8" font-weight="400">Open to senior engineering opportunities. Site</text>
+  <text x="14" y="141" font-size="14" fill="#C5D6E8" font-weight="400">reliability · DevOps leadership · Platform</text>
+  <text x="14" y="158" font-size="14" fill="#C5D6E8" font-weight="400">engineering · Cloud and solutions architecture</text>
+  <text x="14" y="175" font-size="14" fill="#C5D6E8" font-weight="400">· AI infrastructure · Staff infrastructure</text>
+  <text x="14" y="192" font-size="14" fill="#C5D6E8" font-weight="400">engineering.</text>
+</svg>

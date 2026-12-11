@@ -1,22 +1,27 @@
-<!-- Professional engineering profile -->
-<div align="center">
-  <img src="assets/banner.svg" width="960" alt="Vamsi Krishna Samboju — Senior SRE and DevOps Engineering Lead. 12+ years in IT, 7+ years in DevOps and AWS." />
-  <p><a href="https://samboju.com">Professional Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sambojuvamsikrishna-pro/">LinkedIn</a></p>
-</div>
+# Vamsi Krishna Samboju
+
+Senior SRE & DevOps Engineering Lead
+
+Engineering reliable, secure, scalable and intelligent infrastructure.
 
 ## About me
 
 I am an infrastructure engineer and technical leader with 12+ years in IT and 7+ years in DevOps, cloud infrastructure and site reliability engineering. Most recently at **Visa Technology and Operations**, I supported mission-critical Kubernetes infrastructure across multiple global regions.
 
+- **AWS** · 7+ years · Production experience
+- **Azure** · 2+ years · Professional experience
+- **GCP** · Working Knowledge · Hands-on training
+
 My work spans cloud platform architecture, infrastructure automation, software delivery and production reliability. I bring 7+ years of AWS experience, 2+ years of Azure experience and hands-on working knowledge of GCP developed through professional-level training and practical exercises. Through independent engineering projects, I am extending these principles into AI infrastructure and edge computing.
 
 ## Engineering capabilities
 
-| | |
-|:---|:---|
-| **Cloud Architecture**<br>Design resilient cloud infrastructure with AWS, Azure, networking and identity controls. | **Platform Engineering**<br>Operate Kubernetes platforms and enable repeatable deployments with Mirantis, EKS and Docker. |
-| **Site Reliability Engineering**<br>Investigate production incidents, improve observability and support operational resilience with Splunk, Grafana and AppDynamics. | **DevOps & Infrastructure Automation**<br>Build repeatable infrastructure and delivery workflows with Terraform, Ansible, Packer and CI/CD. |
-| **AI Infrastructure & Edge Computing**<br>Explore distributed state, LLM orchestration and intelligent operations through Cloudflare Workers, Workers AI and Durable Objects. | **Security & Governance**<br>Apply least privilege, certificate lifecycle management, controlled releases and resource governance. |
+- **Cloud Architecture** — Resilient cloud infrastructure, networking and identity controls. AWS · Azure · GCP
+- **Platform Engineering** — Container platforms and repeatable deployments. Kubernetes · Mirantis · EKS · Docker
+- **Site Reliability Engineering** — Production resilience, observability and incident investigation. Splunk · Grafana · AppDynamics
+- **DevOps & Automation** — Repeatable infrastructure and delivery workflows. Terraform · Ansible · Packer · CI/CD
+- **AI Infrastructure & Edge Computing** — Distributed state and controlled AI execution. Cloudflare · Workers AI · LLMs
+- **Security & Governance** — Least privilege, certificate lifecycle and operational safeguards. IAM · PKI · RBAC · FinOps
 
 ---
 
@@ -36,9 +41,9 @@ The engineering focus is controlled AI execution: validated diagnostic requests,
 
 **Architecture:** Cloudflare Workers · Workers AI · Llama 3.3 · Agents SDK · Durable Objects · SQLite · TypeScript · React
 
-[Explore the source code →](https://github.com/sambojuforge/cf_ai_opspilot) &nbsp;·&nbsp; [Read the engineering case study →](https://samboju.com/case-studies/opspilot-ai/)
+[Explore the source code →](https://github.com/sambojuforge/cf_ai_opspilot)
 
-*Independent open-source engineering project.*
+*Independent open-source project — not affiliated with or endorsed by Cloudflare or any employer.*
 
 ---
 
@@ -91,9 +96,6 @@ Completed training through A Cloud Guru in Kubernetes administration (CKA prepar
 
 ## Let's connect
 
-Open to senior engineering opportunities in site reliability, DevOps leadership, platform engineering, cloud architecture and AI infrastructure.
-
-[Professional portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/)
-
+Open to senior engineering opportunities in site reliability, DevOps leadership, platform engineering, cloud and solutions architecture, AI infrastructure and staff infrastructure engineering.
 
 [Portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/) · [Email](mailto:sambojuvamsikrishna.pro@gmail.com)

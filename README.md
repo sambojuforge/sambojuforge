@@ -1,75 +1,63 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/banner-mobile.svg">
+  <img src="assets/banner.svg" width="760" alt="Vamsi Krishna Samboju, Senior SRE and DevOps Engineering Lead. 12+ years in IT, 7+ in DevOps, 7+ in AWS.">
+</picture>
 
-[![Vamsi Krishna Samboju — Senior SRE and DevOps Engineering Lead](assets/banner.svg)](https://samboju.com)
+<div align="center"><a href="https://samboju.com"><img src="assets/contact-portfolio.svg" width="96" height="44" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/sambojuvamsikrishna-pro/"><img src="assets/contact-linkedin.svg" width="96" height="44" alt="LinkedIn"></a> <a href="mailto:sambojuvamsikrishna.pro@gmail.com"><img src="assets/contact-email.svg" width="96" height="44" alt="Email"></a></div>
+<div align="center"><a href="PROFILE-TEXT.md">Plain-text profile</a></div>
 
-[Portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/) · [Email](mailto:sambojuvamsikrishna.pro@gmail.com)
+<a name="profile-about"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/about-mobile.svg">
+  <img src="assets/about.svg" width="760" alt="About me. AWS: 7+ years, production experience. Azure: 2+ years, professional experience. GCP: Working Knowledge, Hands-on training.">
+</picture>
 
-</div>
+<a name="profile-capabilities"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/capabilities-mobile.svg">
+  <img src="assets/capabilities.svg" width="760" alt="Engineering capabilities: Cloud Architecture, Platform Engineering, Site Reliability Engineering, DevOps and Automation, AI Infrastructure and Edge Computing, Security and Governance.">
+</picture>
 
----
+<a name="profile-opspilot"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/opspilot-mobile.svg">
+  <img src="assets/opspilot.svg" width="760" alt="Flagship engineering project: OpsPilot AI, an open-source infrastructure incident investigation and response project.">
+</picture>
 
-## About me
+<p><a href="https://github.com/sambojuforge/cf_ai_opspilot">OpsPilot AI source code</a><br><em>Independent open-source project — not affiliated with or endorsed by Cloudflare or any employer.</em></p>
 
-![About me — 12+ years in IT and 7+ years in DevOps, cloud infrastructure and SRE. AWS 7+ years production experience. Azure 2+ years professional experience. GCP working knowledge, hands-on training.](assets/about.svg)
+<a name="profile-work"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/work-mobile.svg">
+  <img src="assets/work.svg" width="760" alt="Selected engineering work: industrial IoT architecture, Lambda delivery, incident investigation and AMI automation.">
+</picture>
 
----
+<p><a href="https://samboju.com/case-studies/aws-iot-cloud-platform/">AWS IoT Cloud Platform Architecture</a> · <a href="https://samboju.com/case-studies/analytics-lambda-deployment/">Automating Containerized AWS Lambda Deployments for Data Analytics</a> · <a href="https://samboju.com/case-studies/production-database-overload/">Investigating a Production Failure Caused by Excessive Database Calls</a> · <a href="https://samboju.com/case-studies/ami-automation/">Automating AWS AMI Creation for Linux and Windows Build Environments</a></p>
 
-## Engineering capabilities
+<a name="profile-repositories"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/repositories-mobile.svg">
+  <img src="assets/repositories.svg" width="760" alt="Infrastructure repositories for Linux, Windows web server and Windows SQL Server images.">
+</picture>
 
-![Engineering capabilities — Cloud Architecture, Platform Engineering, Site Reliability Engineering, DevOps and Automation, AI Infrastructure and Edge Computing, Security and Governance.](assets/capabilities.svg)
+<p><a href="https://github.com/sambojuforge/Linux_AMI">Linux_AMI</a> · <a href="https://github.com/sambojuforge/Windows_Webserver_AMI">Windows_Webserver_AMI</a> · <a href="https://github.com/sambojuforge/Windows_SQLserver_AMI">Windows_SQLserver_AMI</a></p>
 
----
+<a name="profile-recognition"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/recognition-mobile.svg">
+  <img src="assets/recognition.svg" width="760" alt="Professional recognition from Visa Technology and Operations, CIBC and Georgian College.">
+</picture>
 
-## Flagship open-source project
+<a name="profile-development"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/development-mobile.svg">
+  <img src="assets/development.svg" width="760" alt="Professional development: Kubernetes, AWS and Google Cloud training.">
+</picture>
 
-[![OpsPilot AI — Intelligent Infrastructure Incident Investigation and Response. Edge-native AI-assisted diagnostics, persistent incident state, evidence-driven reports and runbooks. 400 automated tests. 3 Durable Object components. Deterministic security guardrails. Built-in AI resource governance.](assets/opspilot.svg)](https://samboju.com/case-studies/opspilot-ai/)
+<a name="profile-connect"></a>
+<picture>
+  <source media="(max-width: 850px)" srcset="assets/connect-mobile.svg">
+  <img src="assets/connect.svg" width="760" alt="Let&#x27;s connect. Open to senior engineering opportunities.">
+</picture>
 
-[Source code](https://github.com/sambojuforge/cf_ai_opspilot) · [Case study](https://samboju.com/case-studies/opspilot-ai/)
-
-*Independent open-source project — not affiliated with or endorsed by Cloudflare or any employer.*
-
----
-
-## Selected engineering work
-
-![Selected engineering work — AWS IoT Cloud Platform Architecture, Containerized AWS Lambda Deployments, Production Incident Investigation, AWS AMI Automation.](assets/work.svg)
-
-[AWS IoT Cloud Platform Architecture](https://samboju.com/case-studies/aws-iot-cloud-platform/) · [Automating Containerized AWS Lambda Deployments for Data Analytics](https://samboju.com/case-studies/analytics-lambda-deployment/) · [Investigating a Production Failure Caused by Excessive Database Calls](https://samboju.com/case-studies/production-database-overload/) · [Automating AWS AMI Creation for Linux and Windows Build Environments](https://samboju.com/case-studies/ami-automation/)
-
----
-
-## Infrastructure repositories
-
-![Infrastructure repositories — Linux_AMI, Windows_Webserver_AMI, Windows_SQLserver_AMI.](assets/repositories.svg)
-
-[Linux\_AMI](https://github.com/sambojuforge/Linux_AMI) · [Windows\_Webserver\_AMI](https://github.com/sambojuforge/Windows_Webserver_AMI) · [Windows\_SQLserver\_AMI](https://github.com/sambojuforge/Windows_SQLserver_AMI)
-
----
-
-## Professional recognition
-
-![Professional recognition — Visa Technology and Operations: Execute with Excellence and Collaborate as One, 2025. CIBC: Achievers Award, 2014 and 2015. Georgian College: Dean's List, 2014.](assets/recognition.svg)
-
----
-
-## Professional development
-
-![Professional development — Kubernetes Administration: CKA preparation, A Cloud Guru. AWS DevOps Engineer Professional: Professional-level training, A Cloud Guru. Google Cloud DevOps Engineering: Professional-level training, A Cloud Guru. Course completions, not industry certifications.](assets/development.svg)
-
----
-
-## Let's connect
-
-[![Let's connect — Open to senior SRE, DevOps leadership, platform engineering and AI infrastructure opportunities. Portfolio: samboju.com. LinkedIn. Professional email: sambojuvamsikrishna.pro@gmail.com](assets/connect.svg)](https://samboju.com)
-
-<div align="center">
-
-[Portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/) · [Email](mailto:sambojuvamsikrishna.pro@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-<sub><a href="PROFILE-TEXT.md">Plain-text profile</a></sub>
-</div>
+<div align="center"><a href="https://samboju.com"><img src="assets/contact-portfolio.svg" width="96" height="44" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/sambojuvamsikrishna-pro/"><img src="assets/contact-linkedin.svg" width="96" height="44" alt="LinkedIn"></a> <a href="mailto:sambojuvamsikrishna.pro@gmail.com"><img src="assets/contact-email.svg" width="96" height="44" alt="Email"></a></div>

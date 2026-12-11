@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="768" viewBox="0 0 320 768" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Selected engineering work</title>
+  <desc id="desc">Selected engineering work: industrial IoT architecture, Lambda delivery, incident investigation and AMI automation.</desc>
+  <rect x="0" y="0" width="320" height="768" rx="13" fill="#0B1526"/>
+  <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Selected engineering</text>
+  <text x="46" y="60" font-size="22" fill="#FFFFFF" font-weight="700">work</text>
+  <text x="14" y="94" font-size="14" fill="#8CC6EB" font-weight="400">ARCHITECTURE · AUTOMATION ·</text>
+  <text x="14" y="111" font-size="14" fill="#8CC6EB" font-weight="400">RELIABILITY</text>
+  <path d="M14 126h292" stroke="#293C52"/>
+  <rect x="14" y="137" width="292" height="153" rx="10" fill="#15283D"/>
+  <g transform="translate(26 146) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="55" y="162" font-size="15" fill="#FFFFFF" font-weight="700">AWS IoT Cloud Platform</text>
+  <text x="55" y="181" font-size="15" fill="#FFFFFF" font-weight="700">Architecture</text>
+  <text x="26" y="203" font-size="14" fill="#C5D6E8" font-weight="400">Industrial IoT cloud architecture, data</text>
+  <text x="26" y="220" font-size="14" fill="#C5D6E8" font-weight="400">ingestion and distributed infrastructure.</text>
+  <path d="M26 234h268" stroke="#293C52"/>
+  <text x="26" y="253" font-size="14" fill="#A9BDD1" font-weight="400">AWS IoT Core · Kinesis · Terraform ·</text>
+  <text x="26" y="270" font-size="14" fill="#A9BDD1" font-weight="400">Kubernetes</text>
+  <rect x="14" y="298" width="292" height="170" rx="10" fill="#15283D"/>
+  <g transform="translate(26 307) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3Z M14 14h7v7h-7Z M10 6h7v8 M6 10v7h8"/></g>
+  <text x="55" y="323" font-size="15" fill="#FFFFFF" font-weight="700">Containerized AWS Lambda</text>
+  <text x="55" y="342" font-size="15" fill="#FFFFFF" font-weight="700">Deployments</text>
+  <text x="26" y="364" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable delivery workflows enabling</text>
+  <text x="26" y="381" font-size="14" fill="#C5D6E8" font-weight="400">analytics developers to deploy</text>
+  <text x="26" y="398" font-size="14" fill="#C5D6E8" font-weight="400">independently.</text>
+  <path d="M26 412h268" stroke="#293C52"/>
+  <text x="26" y="431" font-size="14" fill="#A9BDD1" font-weight="400">Lambda · Docker · ECR · Terraform ·</text>
+  <text x="26" y="448" font-size="14" fill="#A9BDD1" font-weight="400">CI/CD</text>
+  <rect x="14" y="476" width="292" height="153" rx="10" fill="#15283D"/>
+  <g transform="translate(26 485) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></g>
+  <text x="55" y="501" font-size="15" fill="#FFFFFF" font-weight="700">Production Incident</text>
+  <text x="55" y="520" font-size="15" fill="#FFFFFF" font-weight="700">Investigation</text>
+  <text x="26" y="542" font-size="14" fill="#C5D6E8" font-weight="400">Investigating excessive database calls</text>
+  <text x="26" y="559" font-size="14" fill="#C5D6E8" font-weight="400">through observability and root cause</text>
+  <text x="26" y="576" font-size="14" fill="#C5D6E8" font-weight="400">analysis.</text>
+  <path d="M26 590h268" stroke="#293C52"/>
+  <text x="26" y="609" font-size="14" fill="#A9BDD1" font-weight="400">AppDynamics · Splunk · RCA</text>
+  <rect x="14" y="637" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 646) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v8H3Z M3 13h18v8H3Z M6 7h1 M6 17h1"/></g>
+  <text x="55" y="662" font-size="15" fill="#FFFFFF" font-weight="700">AWS AMI Automation</text>
+  <text x="26" y="684" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable image creation, configuration</text>
+  <text x="26" y="701" font-size="14" fill="#C5D6E8" font-weight="400">management and compliance validation.</text>
+  <path d="M26 715h268" stroke="#293C52"/>
+  <text x="26" y="734" font-size="14" fill="#A9BDD1" font-weight="400">Packer · Ansible · InSpec · Azure DevOps</text>
+</svg>

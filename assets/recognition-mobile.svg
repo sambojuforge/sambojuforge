@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="484" viewBox="0 0 320 484" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Professional recognition</title>
+  <desc id="desc">Professional recognition from Visa Technology and Operations, CIBC and Georgian College.</desc>
+  <rect x="0" y="0" width="320" height="484" rx="13" fill="#0B1526"/>
+  <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14 M7 15l-2 7 7-3 7 3-2-7"/></g>
+  <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Professional</text>
+  <text x="46" y="60" font-size="22" fill="#FFFFFF" font-weight="700">recognition</text>
+  <text x="14" y="94" font-size="14" fill="#8CC6EB" font-weight="400">ENGINEERING EXCELLENCE ·</text>
+  <text x="14" y="111" font-size="14" fill="#8CC6EB" font-weight="400">ACHIEVEMENTS</text>
+  <path d="M14 126h292" stroke="#293C52"/>
+  <rect x="14" y="137" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 146) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14 M7 15l-2 7 7-3 7 3-2-7"/></g>
+  <text x="55" y="162" font-size="15" fill="#FFFFFF" font-weight="700">Visa Technology and Operations</text>
+  <text x="26" y="184" font-size="14" fill="#C5D6E8" font-weight="400">Execute with Excellence &amp; Collaborate as</text>
+  <text x="26" y="201" font-size="14" fill="#C5D6E8" font-weight="400">One</text>
+  <path d="M26 215h268" stroke="#293C52"/>
+  <text x="26" y="234" font-size="14" fill="#A9BDD1" font-weight="400">2025</text>
+  <rect x="14" y="262" width="292" height="100" rx="10" fill="#15283D"/>
+  <g transform="translate(26 271) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14 M7 15l-2 7 7-3 7 3-2-7"/></g>
+  <text x="55" y="287" font-size="15" fill="#FFFFFF" font-weight="700">CIBC</text>
+  <text x="26" y="309" font-size="14" fill="#C5D6E8" font-weight="400">Achievers Award</text>
+  <path d="M26 323h268" stroke="#293C52"/>
+  <text x="26" y="342" font-size="14" fill="#A9BDD1" font-weight="400">2014 &amp; 2015</text>
+  <rect x="14" y="370" width="292" height="100" rx="10" fill="#15283D"/>
+  <g transform="translate(26 379) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14 M7 15l-2 7 7-3 7 3-2-7"/></g>
+  <text x="55" y="395" font-size="15" fill="#FFFFFF" font-weight="700">Georgian College</text>
+  <text x="26" y="417" font-size="14" fill="#C5D6E8" font-weight="400">Dean&#x27;s List</text>
+  <path d="M26 431h268" stroke="#293C52"/>
+  <text x="26" y="450" font-size="14" fill="#A9BDD1" font-weight="400">2014</text>
+</svg>

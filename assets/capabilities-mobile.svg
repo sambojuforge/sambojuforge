@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="868" viewBox="0 0 320 868" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Engineering capabilities</title>
+  <desc id="desc">Engineering capabilities: Cloud Architecture, Platform Engineering, Site Reliability Engineering, DevOps and Automation, AI Infrastructure and Edge Computing, Security and Governance.</desc>
+  <rect x="0" y="0" width="320" height="868" rx="13" fill="#0B1526"/>
+  <g transform="translate(14 13) scale(0.95833)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="46" y="33" font-size="22" fill="#FFFFFF" font-weight="700">Engineering capabilities</text>
+  <text x="14" y="67" font-size="14" fill="#8CC6EB" font-weight="400">DESIGN · BUILD · AUTOMATE · OPERATE</text>
+  <path d="M14 82h292" stroke="#293C52"/>
+  <rect x="14" y="93" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 102) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h15a4 4 0 0 0 0-8 7 7 0 0 0-13-1A5 5 0 0 0 4 17Z"/></g>
+  <text x="55" y="118" font-size="15" fill="#FFFFFF" font-weight="700">Cloud Architecture</text>
+  <text x="26" y="140" font-size="14" fill="#C5D6E8" font-weight="400">Resilient cloud infrastructure, networking</text>
+  <text x="26" y="157" font-size="14" fill="#C5D6E8" font-weight="400">and identity controls.</text>
+  <path d="M26 171h268" stroke="#293C52"/>
+  <text x="26" y="190" font-size="14" fill="#A9BDD1" font-weight="400">AWS · Azure · GCP</text>
+  <rect x="14" y="218" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 227) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 12 3 22 8 12 13Z M2 12 12 17 22 12 M2 16 12 21 22 16"/></g>
+  <text x="55" y="243" font-size="15" fill="#FFFFFF" font-weight="700">Platform Engineering</text>
+  <text x="26" y="265" font-size="14" fill="#C5D6E8" font-weight="400">Container platforms and repeatable</text>
+  <text x="26" y="282" font-size="14" fill="#C5D6E8" font-weight="400">deployments.</text>
+  <path d="M26 296h268" stroke="#293C52"/>
+  <text x="26" y="315" font-size="14" fill="#A9BDD1" font-weight="400">Kubernetes · Mirantis · EKS · Docker</text>
+  <rect x="14" y="343" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 352) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></g>
+  <text x="55" y="368" font-size="15" fill="#FFFFFF" font-weight="700">Site Reliability Engineering</text>
+  <text x="26" y="390" font-size="14" fill="#C5D6E8" font-weight="400">Production resilience, observability and</text>
+  <text x="26" y="407" font-size="14" fill="#C5D6E8" font-weight="400">incident investigation.</text>
+  <path d="M26 421h268" stroke="#293C52"/>
+  <text x="26" y="440" font-size="14" fill="#A9BDD1" font-weight="400">Splunk · Grafana · AppDynamics</text>
+  <rect x="14" y="468" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 477) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3Z M14 14h7v7h-7Z M10 6h7v8 M6 10v7h8"/></g>
+  <text x="55" y="493" font-size="15" fill="#FFFFFF" font-weight="700">DevOps &amp; Automation</text>
+  <text x="26" y="515" font-size="14" fill="#C5D6E8" font-weight="400">Repeatable infrastructure and delivery</text>
+  <text x="26" y="532" font-size="14" fill="#C5D6E8" font-weight="400">workflows.</text>
+  <path d="M26 546h268" stroke="#293C52"/>
+  <text x="26" y="565" font-size="14" fill="#A9BDD1" font-weight="400">Terraform · Ansible · Packer · CI/CD</text>
+  <rect x="14" y="593" width="292" height="136" rx="10" fill="#15283D"/>
+  <g transform="translate(26 602) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0 M3 6v12a9 4 0 0 0 18 0V6 M3 12a9 4 0 0 0 18 0"/></g>
+  <text x="55" y="618" font-size="15" fill="#FFFFFF" font-weight="700">AI Infrastructure &amp; Edge</text>
+  <text x="55" y="637" font-size="15" fill="#FFFFFF" font-weight="700">Computing</text>
+  <text x="26" y="659" font-size="14" fill="#C5D6E8" font-weight="400">Distributed state and controlled AI</text>
+  <text x="26" y="676" font-size="14" fill="#C5D6E8" font-weight="400">execution.</text>
+  <path d="M26 690h268" stroke="#293C52"/>
+  <text x="26" y="709" font-size="14" fill="#A9BDD1" font-weight="400">Cloudflare · Workers AI · LLMs</text>
+  <rect x="14" y="737" width="292" height="117" rx="10" fill="#15283D"/>
+  <g transform="translate(26 746) scale(0.87500)" fill="none" stroke="#8CC6EB" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 5-9 10-9 10S3 17 3 12V6Z M8 12l3 3 5-6"/></g>
+  <text x="55" y="762" font-size="15" fill="#FFFFFF" font-weight="700">Security &amp; Governance</text>
+  <text x="26" y="784" font-size="14" fill="#C5D6E8" font-weight="400">Least privilege, certificate lifecycle and</text>
+  <text x="26" y="801" font-size="14" fill="#C5D6E8" font-weight="400">operational safeguards.</text>
+  <path d="M26 815h268" stroke="#293C52"/>
+  <text x="26" y="834" font-size="14" fill="#A9BDD1" font-weight="400">IAM · PKI · RBAC · FinOps</text>
+</svg>
