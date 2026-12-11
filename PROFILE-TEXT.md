@@ -98,4 +98,8 @@ Completed training through A Cloud Guru in Kubernetes administration (CKA prepar
 
 Open to senior engineering opportunities in site reliability, DevOps leadership, platform engineering, cloud and solutions architecture, AI infrastructure and staff infrastructure engineering.
 
-[Portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/) · [Email](mailto:sambojuvamsikrishna.pro@gmail.com)
+[Portfolio](https://samboju.com) · [LinkedIn](https://www.linkedin.com/in/sambojuvamsikrishna-pro/)
+
+<a name="copy-email"></a>
+
+Email · `sambojuvamsikrishna.pro@gmail.com`

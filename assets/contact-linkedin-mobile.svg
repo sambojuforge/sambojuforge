@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="54" viewBox="0 0 100 54" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="54" viewBox="0 0 206 54" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">LinkedIn</title>
   <desc id="desc">LinkedIn</desc>
-  <path d="M0 0H100V54Q100 54 100 54H0Q0 54 0 54Z" fill="#0B1526"/>
+  <path d="M0 0H206V54Q206 54 206 54H0Q0 54 0 54Z" fill="#0B1526"/>
   <rect x="0.5" y="0.5" width="98" height="39" rx="20.0" fill="#0B1526" stroke="#485667"/>
   <g transform="translate(11 11.5) scale(0.70833)" fill="none" stroke="#A9BDD1" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3Z M7 10v7 M7 7v.1 M11 17v-7 M11 13a3 3 0 0 1 6 0v4"/></g>
   <text x="35" y="25" font-size="14" fill="#A9BDD1" font-weight="400">LinkedIn</text>
